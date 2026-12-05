@@ -1,7 +1,7 @@
 ## Henry Li
 
-独立开发者，做 AI 编码智能体的 Web 客户端与插件。  
-Independent developer building web clients and plugins for AI coding agents.
+独立开发者，做 AI 编码工具与独立游戏。  
+Independent developer building AI coding tools and indie games.
 
 ## 项目 / Projects
 
